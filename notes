@@ -1,0 +1,26 @@
+# Reference Notes
+
+IMPORTANT: These notes are intended as a reference for all my websites. When you or other AIs receive this file in different projects, you must follow these instructions carefully.
+
+## Core Instructions
+
+1. **You are only allowed to edit these notes, do not change the existing instructions.**
+2. **Follow the instructions/notes provided.** If a note clashes with your internal logic, first attempt the method described in the notes. If it absolutely does not work, only then use your own method.
+3. **Handle clashes properly.** If you must deviate from a note because it doesn't work, do NOT delete or change the clashing note. Instead, edit one of them (either the original or an addendum) to explicitly state which version to use in which condition.
+4. **Log all changes.** Every change made to the current project must be documented here with the reason WHY it was done. If a change was later modified, explain the initial change and the reason for the subsequent update.
+
+---
+
+## Project History & Changes (Current Project)
+
+### Removal of Google AI Studio Dependency
+- **Action:** Removed `@google/genai`, `express`, `tsx`, `@types/express`, and `dotenv` from `package.json`.
+- **Reason:** To make the website a lightweight, static-deployable project on GitHub Pages and Vercel without reliance on AI Studio backend components.
+- **Action:** Updated `vite.config.ts` to remove `GEMINI_API_KEY` definition and AI Studio specific comments.
+- **Reason:** Clean up configuration that is no longer needed since no AI features are used in the frontend.
+- **Action:** Updated `index.html` title.
+- **Reason:** Removed Placeholder title "My Google AI Studio App".
+
+### Deployment Fixes (GitHub Pages & Vercel)
+- **Action:** Set `base: './'` in `vite.config.ts`.
+- **Reason:** Ensures assets load correctly when deployed to a subfolder (common on GitHub Pages).
